@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pangram goggles</title>
+<meta name="description" content="Point an iPhone at text or an image and ask Pangram whether AI made it.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#f4f2ee; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --rule:#e2dfd8; --accent:#2f5bd3; --ai:#b4301f; --human:#1f7a4a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161618; --card:#202024; --ink:#ececee; --muted:#9a9aa2; --rule:#33333a; --accent:#7f9cff; --ai:#ff7a66; --human:#5fd39a; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0 }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,Helvetica,sans-serif; font-size:17px; line-height:1.6; }
+  header { max-width:560px; margin:0 auto; padding:20px 20px 0; }
+  header a { color:var(--muted); text-decoration:none; font-size:15px; }
+  header a:hover { color:var(--accent); }
+  main { max-width:560px; margin:0 auto; padding:28px 20px 56px; }
+  h1 { font-family:Fraunces,Georgia,serif; font-weight:400; font-size:44px; line-height:1.1; }
+  .lede { color:var(--muted); margin:10px 0 32px; }
+  h2 { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:36px 0 12px; font-weight:600; }
+  .sample { background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:18px 18px 16px; margin-bottom:14px; font-family:Georgia,serif; font-size:18px; line-height:1.55; }
+  .tag { display:inline-block; font-family:Inter,sans-serif; font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; margin-bottom:8px; }
+  .tag.a { color:var(--ai); } .tag.h { color:var(--human); }
+  details summary { cursor:pointer; color:var(--muted); font-size:14px; margin-bottom:10px; }
+  ol { padding-left:22px; } li { margin:6px 0; }
+  a { color:var(--accent); }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; border-radius:10px; padding:10px 16px; font-weight:600; margin:4px 0 12px; }
+  .fine { color:var(--muted); font-size:14px; margin-top:28px; }
+</style>
+</head>
+<body>
+<header><a href="/">← Adam Isom</a></header>
+<main>
+  <h1>pangram goggles</h1>
+  <p class="lede">Scan real-world, physical text and images and see if they're AI-generated.</p>
+  <p style="margin:-18px 0 32px">This iPhone Shortcut, assuming you have a <a href="https://www.pangram.com/">Pangram</a> subscription, lets you just click it and a couple seconds later you get a verdict.</p>
+
+  <h2>Try it on these</h2>
+  <p style="margin-bottom:14px">Point the camera at one paragraph at a time.</p>
+  <details><summary>Which is which? (spoiler)</summary><p style="margin-bottom:14px;font-size:15px">The first was written by an AI model in November 2026. The second is from Thoreau's <i>Walden</i> (1854).</p></details>
+
+  <div class="sample"><span class="tag">Sample A</span><br>
+  In today's fast-paced world, it's easy to feel disconnected from what truly matters. That's why intentional living has become more important than ever. By slowing down and reflecting on our values, we can create a life that feels both meaningful and fulfilling. Whether it's spending quality time with loved ones, pursuing a passion project, or simply taking a mindful walk in nature, small choices can have a profound impact on our overall well-being. Ultimately, intentional living isn't about perfection; it's about progress. It empowers us to embrace each moment with clarity, purpose, and gratitude, unlocking our full potential along the way.</div>
+
+  <div class="sample"><span class="tag">Sample B</span><br>
+  I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life, to live so sturdily and Spartan-like as to put to rout all that was not life, to cut a broad swath and shave close, to drive life into a corner, and reduce it to its lowest terms.</div>
+
+  <h2>Set it up!</h2>
+  <ol>
+    <li>Get a Pangram API key at <a href="https://www.pangram.com/apikey">pangram.com/apikey</a>. Their Individual plan includes $10 a month of API credit, which covers about 200 text checks or 40 image checks.</li>
+    <li>On your iPhone, download the shortcut and tap Add Shortcut. When it asks, paste your key.<br><a class="btn" href="Pangram%20Goggles.shortcut">Download the shortcut</a></li>
+    <li>Press play. It'll have you take a photo.<br>🪄 <i>Check existing photos/screenshots</i>: just open Photos, tap Share, then the shortcut will be there (press play).</li>
+  </ol>
+  <p class="fine"><i>Note: Text needs at least 50 words.</i> Your key stays inside the shortcut on your phone, and the photo goes only to Pangram.</p>
+</main>
+</body>
+</html>
